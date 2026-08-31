@@ -1,0 +1,289 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+
+
+
+header {
+    background-color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    margin: 0;
+    color: #e55b32;
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+
+nav a:hover {
+    color: #e55b32;
+}
+
+
+
+
+.intro {
+    background-color: #eee8dd;
+    padding: 70px 8%;
+}
+
+.intro h2 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    font-size: 18px;
+    color: #666;
+}
+
+button {
+    background-color: #e55b32;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #c94825;
+}
+
+
+
+
+#restaurants {
+    padding: 60px 8%;
+}
+
+#restaurants h2,
+.menu h2,
+.map h2 {
+    font-size: 32px;
+}
+
+
+
+
+.filters {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border: 1px solid #ddd;
+}
+
+.filters label {
+    margin-right: 5px;
+}
+
+select,
+input {
+    padding: 9px;
+    margin-right: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+
+
+.restaurant-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.restaurant {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.restaurant h3 {
+    margin-top: 0;
+}
+
+.restaurant p {
+    color: #666;
+    font-size: 14px;
+}
+
+.restaurant button {
+    margin-top: 10px;
+    background-color: white;
+    color: #e55b32;
+    border: 1px solid #e55b32;
+}
+
+.restaurant button:hover {
+    background-color: #e55b32;
+    color: white;
+}
+
+
+
+
+.menu {
+    padding: 60px 8%;
+    background-color: #292929;
+    color: white;
+}
+
+.menu h2 {
+    margin-top: 0;
+}
+
+.food {
+    background-color: white;
+    color: #333;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 6px;
+}
+
+.food h4 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.food p {
+    color: #666;
+}
+
+.food strong {
+    color: #e55b32;
+}
+
+
+
+
+#weekly-menu {
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+.week {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+}
+
+.day {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.day h3 {
+    color: #e55b32;
+}
+
+.day p {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+
+
+
+.map {
+    background-color: white;
+    padding: 60px 8%;
+}
+
+.map-box {
+    height: 300px;
+    background-color: #ddd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 7px;
+}
+
+.map-box p {
+    font-size: 18px;
+    color: #666;
+}
+
+
+
+
+footer {
+    background-color: #292929;
+    color: white;
+    padding: 35px 8%;
+}
+
+footer h2 {
+    color: #e55b32;
+}
+
+footer p {
+    color: #aaa;
+}
+
+
+
+
+@media (max-width: 800px) {
+
+    header {
+        display: block;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        margin-right: 15px;
+        margin-left: 0;
+    }
+
+    .restaurant-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .week {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .intro h2 {
+        font-size: 30px;
+    }
+
+    .restaurant-container {
+        grid-template-columns: 1fr;
+    }
+
+    .week {
+        grid-template-columns: 1fr;
+    }
+
+    .filters input,
+    .filters select {
+        width: 100%;
+        margin-top: 8px;
+        margin-bottom: 15px;
+    }
+}
